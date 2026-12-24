@@ -11,10 +11,16 @@
   "license": "0BSD",
   "homepage": "https://bloodjewel-calculator.gesslar.io",
   "devDependencies": {
-    "@gesslar/uglier": "^0.0.5",
+    "@gesslar/uglier": "^2.4.2",
     "@stylistic/eslint-plugin": "^6.1.1",
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "eslint-plugin-jsdoc": "^65.9.3",
-    "globals": "^16.5.0"
+    "globals": "^17.15.1"
+  },
+  "scripts": {
+    "update": "npx -y npm-check-updates -u && npm install"
+  },
+  "allowScripts": {
+    "@gesslar/toolkit@6.0.4": true
   }
 }
