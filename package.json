@@ -5,16 +5,16 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gesslar/bloodjewel-calculator.git"
+    "url": "git+https://github.com/gesslar/bloodjewel-calculator.gesslar.io.git"
   },
   "author": "gesslar",
   "license": "0BSD",
-  "homepage": "https://github.com/gesslar/bloodjewel-calculator#readme",
+  "homepage": "https://bloodjewel-calculator.gesslar.io",
   "devDependencies": {
     "@gesslar/uglier": "^0.0.5",
-    "@stylistic/eslint-plugin": "^5.6.1",
-    "eslint": "^9.39.1",
-    "eslint-plugin-jsdoc": "^61.4.1",
+    "@stylistic/eslint-plugin": "^6.1.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsdoc": "^65.9.3",
     "globals": "^16.5.0"
   }
 }
