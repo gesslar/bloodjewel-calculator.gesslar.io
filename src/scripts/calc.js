@@ -38,7 +38,7 @@ export default new class Calc {
     }, 50)
   }
 
-  resetGems(evt) {
+  resetGems(_evt) {
     this.#selectedGems.length = 0
     this.#effects = {}
 
